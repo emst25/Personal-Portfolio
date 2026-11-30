@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- EDIT: the text shown in the browser tab -->
+  <title>Emma Sexsmith-Tsuji | Portfolio</title>
+  <meta name="description" content="Portfolio of Your Name">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Public+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <a class="nav-name" href="#top">Emma Sexsmith-Tsuji</a> <!-- EDIT -->
+    <nav>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ INTRO + HEADSHOT ============ -->
+    <section class="hero">
+      <div class="hero-text">
+        <!-- EDIT: your name and a short intro (2-3 sentences) -->
+        <h1>&#9734; Welcome to my portfolio &#9734;</h1>
+        <p>I'm 4th year Economics and CS student at McGill University, and am interested in 
+          data analysis and front-end development and design. Am currently searching 
+          for a Summer 2027 internship, or a full-time position. </p>
+        <a class="button" href="#contact">Get in touch!</a>
+      </div>
+
+      <!-- EDIT: replace images/headshot.svg with your own photo.
+           1. Save your photo in the images folder (e.g. images/me.jpg)
+           2. Change the src below to "images/me.jpg"
+           3. Update the alt text to describe your photo -->
+      <div class="headshot">
+        <img src="emma_headshot.jpg" alt="Individual's headshot">
+      </div>
+    </section>
+
+    <!-- ============ EDUCATION ============ -->
+    <section id="education">
+      <h2>Education</h2>
+
+      <!-- Copy this whole <article> block to add another school -->
+      <article class="entry">
+        <div class="entry-head">
+          <h3>McGill University, Montreal QC</h3> <!-- EDIT: school -->
+          <span class="dates"> August 2023 – Present</span> <!-- EDIT: dates -->
+        </div>
+        <p class="sub">B.A. Economics & Computer Science</p> <!-- EDIT: degree -->
+        <ul>
+          <!-- EDIT: courses, awards, clubs (add or delete <li> lines) -->
+          <li>Relevant courses: Software Systems, Data Structures & Algorithms, Software Design</li>
+          <li>VP Events, Girls Who Code McGill</li>
+          <li>VP Finance, On The Table</li>
+        </ul>
+      </article>
+
+      <article class="entry">
+        <div class="entry-head">
+          <h3>Kitsilano Secondary School, Vancouver BC</h3>
+          <span class="dates">2018 – 2023</span>
+        </div>
+        <p class="sub">French Immersion Program, Double Dogwood Diploma</p>
+        <ul>
+          <li>Yearbook-Future Award, 2023</li>
+          <li>PAC Scholarship Award, 2023</li>
+
+        </ul>
+      </article>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+
+        <!-- Copy this whole <article> block to add another project -->
+        <article class="card">
+          <h3>Academic Student Tool</h3> <!-- EDIT -->
+          <p>A space for McGill students to share course materials and ask questions!</p>
+          <p class="tags">HTML/CSS/JavaScript, PHP, SQL</p> <!-- EDIT: tools used -->
+          <a href="https://github.com/hellfireofdoom/Comp-307-Course-Project" target="_blank">View on GitHub</a> <!-- EDIT: link -->
+        </article>
+
+        <article class="card">
+          <h3>Another project</h3>
+          <p>Class assignments, hackathons, and personal projects all count.</p>
+          <p class="tags">Python</p>
+          <a href="https://github.com/your-username/another-project">View on GitHub</a>
+        </article>
+
+        <!-- <article class="card">
+          <h3>A third project</h3>
+          <p>Delete this card if you only have two projects so far.</p>
+          <p class="tags">Java</p>
+          <a href="https://github.com/your-username/third-project">View on GitHub</a>
+        </article> -->
+
+      </div>
+    </section>
+
+    <!-- ============ RESUME ============ -->
+    <section id="resume">
+      <h2>Resume</h2>
+      <p>Download my resume as a PDF!</p>
+      <!-- EDIT: put your resume in this folder as resume.pdf (or change the filename here) -->
+      <a class="button" href="CV.jpg" download>Download resume</a>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact">
+      <h2>Contact me</h2>
+      <p>Want to collaborate, share feedback, or just say hi? 
+        My inbox is always open, let’s connect &#9734; </p> 
+      <ul class="links">
+        <!-- EDIT: your email and profile links. Delete any you don't want. -->
+        <li><a href="mailto:emma.sexsmith-tsuji@mail.mcgill.ca">emma.sexsmith-tsuji@mail.mcgill.ca</a></li>
+        <li><a href="https://www.linkedin.com/in/emma-sexsmith-tsuji/">LinkedIn</a></li>
+        <li><a href="https://github.com/emst25">GitHub</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Emma Sexsmith-Tsuji</p> <!-- EDIT: name -->
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
